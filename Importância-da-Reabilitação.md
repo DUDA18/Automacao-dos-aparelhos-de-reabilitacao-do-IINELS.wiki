@@ -2,8 +2,7 @@
 > ###   A Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF) define deficiência como um termo genérico para deficiências, limitações de atividades e restrições de participação. Segundo a Organização Mundial da Saúde (OMS), a deficiência é uma condição humana, que pode estar relacionada à idade, comorbidade e condições secundárias, ou seja, muitas pessoas terão uma deficiência temporária ou permanente em algum momento da vida. A deficiência motora pode ser interpretada por uma condição em que a pessoa tem dificuldade em fazer alguns movimentos e, pode ser provocada por algumas doenças como lesão medular, epilepsia, convulsões, doença de Werdnig-Hoffman, esclerose múltipla, amputação, distrofia muscular, artrite, artro gripose, nanismo, osteomielite, Osteogênese imperfeita e até mesmo causada pelo uso de Talidomida (Texeira, 2010).
 > ###  De acordo com a OMS (2018), 1% das pessoas no mundo têm deficiência física e as taxas de deficiência estão aumentando em parte devido ao envelhecimento da população e ao aumento das condições crônicas de saúde. Além disso, conforme relatado na última pesquisa populacional (2010) realizada pelo Instituto Brasileiro de Economia e Estatística (IBGE), sete por cento dos brasileiros apresentam deficiência motora. Um fato importante a ser apontado é que quando esses indivíduos com lesão medular apresentam diminuição nas taxas de atividade física, isso pode resultar em problemas cardiovasculares, osteoporose, obesidade, diabetes mellitus tipo II, e redução da qualidade de vida (Bó et al, 2017 ) Além disso, a estimulação elétrica funcional (FES), que é uma terapia complementar que pode melhorar as deficiências motoras (Popa et al, 2012). Sendo assim, a reabilitação tem sido amplamente usada com intuito aumentar a quantidade de exercícios da pessoa com deficiência, para então, prevenir essas condições e com isso aumentar a qualidade de vida. 
 ***
-
+>
 
 ***
-> > > 
 ***
