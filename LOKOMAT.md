@@ -1,2 +1,4 @@
 # O que é Lokomat?
 ### Segundo a HOCOMA, empresa detentora dos direitos do Lokomat, esse aparelho pode ser definido como um dispositivo médico que oferece treino da marcha altamente repetitivo, além disso, é importante resaltar que ele é indicado para auxiliar o treino em passadeira e tratar pacientes com incapacidades na marcha provocadas por distúrbios neurológicos, musculares ou relacionados com os ossos. O Lokomat automatiza a locomoção na passadeira e melhora o treino em passadeira ao proporcionar um treino intensivo, individualizado e motivacional com feedback constante. Tendo em vista todas a vantagens dessa ferramenta faz-se necessário automatizar cada vez mais seu uso com intuito difundi-lá e a tornar de uso mais fácil, com isso, diminuindo o tempo para ajustar o equipamente e tornando assim o treino mais eficiente. 
+## Lokomat®Pro da Hocoma
+# ![Lokomat](https://img.medicalexpo.com/pt/images_me/photo-g/68750-11939172.jpg)
